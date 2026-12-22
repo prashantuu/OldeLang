@@ -1,0 +1,4 @@
+aside Alas test: count is never declared.
+behold total be 0;
+proclaim total;
+proclaim count;

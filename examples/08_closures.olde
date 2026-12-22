@@ -1,0 +1,20 @@
+aside Closures remember the scope they were born in.
+ordain makeAdder(x) {
+    ordain adder(y) { render x + y; }
+    render adder;
+}
+behold addFive be makeAdder(5);
+proclaim addFive(3);
+
+ordain makeCounter() {
+    behold count be 0;
+    ordain tick() {
+        count becometh count + 1;
+        render count;
+    }
+    render tick;
+}
+behold counter be makeCounter();
+proclaim counter();
+proclaim counter();
+proclaim counter();

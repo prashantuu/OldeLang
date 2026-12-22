@@ -1,0 +1,7 @@
+aside Precedence, grouping, unary minus, modulo, division and strings.
+proclaim 1 + 2 * 3;
+proclaim (4 + 4) * 3;
+proclaim 10 / 4;
+proclaim 7 % 3;
+proclaim -5 + 2;
+proclaim "Good" + " morrow";

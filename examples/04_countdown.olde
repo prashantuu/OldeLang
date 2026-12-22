@@ -1,0 +1,7 @@
+aside A loop.
+behold n be 3;
+whilst n > 0 {
+    proclaim n;
+    n becometh n - 1;
+}
+proclaim "Liftoff!";

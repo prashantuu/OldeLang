@@ -1,0 +1,7 @@
+aside Recursion.
+ordain fact(n) {
+    should n <= 1 { render 1; }
+    render n * fact(n - 1);
+}
+proclaim fact(5);
+proclaim fact(10);

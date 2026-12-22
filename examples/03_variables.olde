@@ -1,0 +1,9 @@
+aside Variables, assignment and block scope.
+behold x be 5;
+x becometh x + 1;
+proclaim x;
+{
+    behold x be 100;
+    proclaim x;
+}
+proclaim x;

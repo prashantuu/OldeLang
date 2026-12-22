@@ -1,0 +1,8 @@
+aside Forsooth test: the semicolon on line 7 is missing.
+behold a be 1;
+behold b be 2;
+proclaim a;
+proclaim b;
+
+proclaim a + b
+proclaim "done";

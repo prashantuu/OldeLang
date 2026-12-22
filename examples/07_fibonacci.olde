@@ -1,0 +1,10 @@
+aside Recursion inside a loop.
+ordain fib(n) {
+    should n < 2 { render n; }
+    render fib(n - 1) + fib(n - 2);
+}
+behold i be 0;
+whilst i < 10 {
+    proclaim fib(i);
+    i becometh i + 1;
+}

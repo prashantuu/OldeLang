@@ -1,0 +1,25 @@
+# One owner per folder. Replace each @handle with the owner's GitHub username.
+# The LAST matching line wins. NOTE: GitHub counts approval from ANY listed owner, so the
+# "all four must approve" rule for core/ is a team rule (see handbook 5.4), not a GitHub setting.
+
+/olde/core/                  @handle-1 @handle-2 @handle-3 @handle-4
+/docs/language-spec.md       @handle-1 @handle-2 @handle-3 @handle-4
+
+/olde/lexer/                 @handle-lexer
+/tests/lexer/                @handle-lexer
+/olde/__main__.py            @handle-lexer
+/olde/runner.py              @handle-lexer
+/olde/repl.py                @handle-lexer
+/tests/e2e/                  @handle-lexer
+/.github/                    @handle-lexer
+
+/olde/parser/                @handle-parser
+/tests/parser/               @handle-parser
+/docs/grammar.md             @handle-parser
+
+/olde/runtime/               @handle-runtime
+/tests/runtime/              @handle-runtime
+
+/olde/interpreter/           @handle-interpreter
+/tests/interpreter/          @handle-interpreter
+/docs/execution-model.md     @handle-interpreter

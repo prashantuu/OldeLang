@@ -1,0 +1,12 @@
+aside Conditionals, logical operators and truthiness.
+behold age be 17;
+should age >= 18 {
+    proclaim "Thou art of age.";
+} otherwise {
+    proclaim "Thou art yet young.";
+}
+should aye and not nay {
+    proclaim "Truth prevails.";
+}
+proclaim naught or "fallback";
+proclaim 0 and "zero is truthy";

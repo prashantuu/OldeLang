@@ -1,0 +1,10 @@
+aside Lists and the built-ins length, push and pop.
+behold nums be [5, 2, 9];
+push(nums, 7);
+proclaim length(nums);
+proclaim nums[2];
+nums[0] becometh 1;
+proclaim nums;
+proclaim pop(nums);
+proclaim nums;
+proclaim [];

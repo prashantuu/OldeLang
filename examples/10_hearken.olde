@@ -1,0 +1,4 @@
+aside Reading a line from the keyboard.
+behold name be "";
+hearken name;
+proclaim "Well met, " + name + "!";
