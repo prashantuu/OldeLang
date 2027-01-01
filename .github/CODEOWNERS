@@ -5,21 +5,21 @@
 /olde/core/                  @handle-1 @handle-2 @handle-3 @handle-4
 /docs/language-spec.md       @handle-1 @handle-2 @handle-3 @handle-4
 
-/olde/lexer/                 @handle-lexer
-/tests/lexer/                @handle-lexer
-/olde/__main__.py            @handle-lexer
-/olde/runner.py              @handle-lexer
-/olde/repl.py                @handle-lexer
-/tests/e2e/                  @handle-lexer
-/.github/                    @handle-lexer
+/olde/lexer/                 @saileshtamang05-dev
+/tests/lexer/                @saileshtamang05-dev
+/olde/__main__.py            @saileshtamang05-dev
+/olde/runner.py              @saileshtamang05-dev
+/olde/repl.py                @saileshtamang05-dev
+/tests/e2e/                  @saileshtamang05-dev
+/.github/                    @saileshtamang05-dev
 
-/olde/parser/                @handle-parser
-/tests/parser/               @handle-parser
-/docs/grammar.md             @handle-parser
+/olde/parser/                @Asmodeus-109
+/tests/parser/               @Asmodeus-109
+/docs/grammar.md             @Asmodeus-109
 
-/olde/runtime/               @handle-runtime
-/tests/runtime/              @handle-runtime
+/olde/runtime/               @sandippandey347
+/tests/runtime/              @sandippandey347
 
-/olde/interpreter/           @handle-interpreter
-/tests/interpreter/          @handle-interpreter
-/docs/execution-model.md     @handle-interpreter
+/olde/interpreter/           @prashantuu
+/tests/interpreter/          @prashantuu
+/docs/execution-model.md     @prashantuu
